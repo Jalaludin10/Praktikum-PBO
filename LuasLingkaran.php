@@ -1,9 +1,11 @@
 <?php
 
+namespace App\Math;
+
 class LuasLingkaran{
 
     public const phi = 3.14;
-    public int $jari;
+    protected int $jari;
 
     public function __construct($isijari =1){
         $this->jari = $isijari;
@@ -12,7 +14,7 @@ class LuasLingkaran{
 
     public function tampil($nama){
         $rumus = LuasLingkaran:: phi * ($this->jari * $this->jari);
-        echo "Lingkaran {$nama} hasilnya adalah: ". $rumus;  
+        echo "Lingkaran {$nama} hasilnya adalah: {$rumus}";  
     }
     
     public static function testing() {
@@ -26,7 +28,3 @@ class LuasLingkaran{
      }
 }
 
-$lingkaran = new LuasLingkaran(12);
-$lingkaran->tampil('ban'); //panggil method tampil
-
-Luaslingkaran::testing();
